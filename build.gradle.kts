@@ -3,7 +3,7 @@ plugins {
     id("org.jetbrains.kotlin.android") version "2.4.20" apply false
 }
 group = "com.mapconductor"
-version = "0.1.0"
+version = "0.2.0"
 android {
     namespace = "com.mapconductor.icons.us"
     compileSdk = 35
